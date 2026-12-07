@@ -1,4 +1,4 @@
-# Topsis-Navdeep-102303787
+# Topsis-Aditya-102483006
 
 ## Overview
 This package implements the **TOPSIS (Technique for Order Preference by Similarity to Ideal Solution)**
@@ -13,7 +13,7 @@ This package can be used directly from the **command line** after installation.
 
 ## Package Name
 
-topsis-navdeep-102303787
+topsis-Aditya-102483006
 
 ---
 
